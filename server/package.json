@@ -4,7 +4,7 @@
   "description": "blog_app",
   "main": "index.js",
   "scripts": {
-    "start": "node init && nodemon src/index.js",
+    "start": "nodemon src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "og",
